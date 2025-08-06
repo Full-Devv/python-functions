@@ -1,0 +1,36 @@
+# Text Analysis Tool Requirements
+# ===============================
+# This file lists all the dependencies needed to run the text analysis tool.
+# Install them using: pip install -r requirements.txt
+
+# Core Python libraries (usually included with Python)
+# tkinter - for GUI (included with most Python installations)
+
+# Optional libraries for enhanced functionality:
+# If you want to add more advanced features, uncomment and install these:
+
+# For advanced sentiment analysis:
+# textblob>=0.17.1
+# vaderSentiment>=3.3.2
+
+# For natural language processing:
+# nltk>=3.8
+# spacy>=3.4.0
+
+# For data visualization (if you want to add charts):
+# matplotlib>=3.5.0
+# seaborn>=0.11.0
+
+# For PDF text extraction:
+# PyPDF2>=3.0.0
+# pdfplumber>=0.7.0
+
+# For web scraping text:
+# requests>=2.28.0
+# beautifulsoup4>=4.11.0
+
+# For advanced text processing:
+# regex>=2022.7.0
+
+# Current implementation uses only Python standard library
+# No additional installations required for basic functionality

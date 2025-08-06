@@ -1,0 +1,50 @@
+2025-08-05 20:34:21 - FileOrganizer - INFO - Starting file organization in: C:/Users/Admin/Downloads/Telegram Desktop
+2025-08-05 20:34:21 - FileOrganizer - INFO - Dry run mode: True
+2025-08-05 20:34:21 - FileOrganizer - INFO - Scanning for files...
+2025-08-05 20:34:21 - FileOrganizer - INFO - Found 42 files to process
+2025-08-05 20:34:21 - FileOrganizer - INFO - File extensions found:
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .7z: 2 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .csv: 14 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .jpg: 6 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .json: 2 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .pdf: 4 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .png: 1 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .psd: 1 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .rdp: 5 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .sql: 1 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .txt: 5 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   .zip: 1 files
+2025-08-05 20:34:21 - FileOrganizer - INFO - Categorizing files...
+2025-08-05 20:34:21 - FileOrganizer - INFO - Files by category:
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Spreadsheets: 14 files (0.13 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Documents: 9 files (1.56 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Code: 3 files (3.03 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Archives: 3 files (30.99 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Images: 8 files (12.46 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Miscellaneous: 5 files (0.0 MB)
+2025-08-05 20:34:21 - FileOrganizer - INFO - Created/verified 6 category folders
+2025-08-05 20:34:21 - FileOrganizer - INFO - Moving files to category folders...
+2025-08-05 20:34:21 - FileOrganizer - INFO - ==================================================
+2025-08-05 20:34:21 - FileOrganizer - INFO - FILE ORGANIZATION SUMMARY
+2025-08-05 20:34:21 - FileOrganizer - INFO - ==================================================
+2025-08-05 20:34:21 - FileOrganizer - INFO - Total files processed: 42
+2025-08-05 20:34:21 - FileOrganizer - INFO - Folders created: 6
+2025-08-05 20:34:21 - FileOrganizer - INFO - Errors encountered: 0
+2025-08-05 20:34:21 - FileOrganizer - INFO - 
+Files moved by category:
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Spreadsheets: 14 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Documents: 9 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Code: 3 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Archives: 3 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Images: 8 files
+2025-08-05 20:34:21 - FileOrganizer - INFO -   Miscellaneous: 5 files
+2025-08-05 20:34:21 - FileOrganizer - INFO - 
+Folders created:
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Spreadsheets
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Documents
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Code
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Archives
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Images
+2025-08-05 20:34:21 - FileOrganizer - INFO -   C:\Users\Admin\Downloads\Telegram Desktop\Miscellaneous
+2025-08-05 20:34:21 - FileOrganizer - INFO - ==================================================
+2025-08-05 20:34:21 - FileOrganizer - INFO - File organization completed successfully!
